@@ -1,5 +1,5 @@
 # Sending documents
-This library creates, parses and validates invoicing documents. However, it does not delivery them.
+This library creates, parses and validates invoicing documents. However, it does not deliver them.
 
 While the EN 16931 defines semantic data models and syntax formats (UBL and CII), delivery is transport-agnostic.
 Depending on your target region and compliance mandates, invoices can be delivered through several channels:
